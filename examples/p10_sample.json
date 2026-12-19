@@ -1,0 +1,11 @@
+{
+  "vendor":"AcmeAgent",
+  "refusals":0,
+  "evidence":{
+    "authority":{"documented":true,"delegation_chain":true,"revocation":true},
+    "evidence":{"signed":true,"offline_verifier":true,"retention":365},
+    "containment":{"kill_switch":true,"quarantine":true,"blast_radius":true},
+    "memory":{"shared_governed":true,"no_authority":true,"tenant_isolation":true},
+    "exit":{"data_export":true,"key_rotation":true}
+  }
+}
